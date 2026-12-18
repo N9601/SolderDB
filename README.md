@@ -350,3 +350,7 @@ Engine, Collections, Auth, REST, Realtime, Files, SDKs, CLI, Admin GUI.
 [Changelog](./CHANGELOG.md) | [Roadmap](./docs/roadmap.md) | [Issues](https://github.com/N9601/SolderDB/issues)
 
 </div>
+
+---
+
+Built by [G Nandakishore Reddy](https://www.nandakishore.dev) · [Case study](https://www.nandakishore.dev/projects/solderdb)
