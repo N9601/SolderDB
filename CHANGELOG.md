@@ -2,7 +2,7 @@
 
 All notable changes are tracked here. SolderDB follows [Semantic Versioning](https://semver.org/).
 
-## [1.0.1] - 2026-10-09
+## [1.0.1] - 2026-12-26
 
 Bug fix and hardening release. No format changes; existing data directories open as before.
 

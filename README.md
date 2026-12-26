@@ -4,7 +4,7 @@
 
 # SolderDB
 
-![Version](https://img.shields.io/badge/Version-1.0.0-e07a25?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.0.1-e07a25?style=flat-square)
 ![Engine](https://img.shields.io/badge/Engine-LSM%20from%20scratch-5b6b8a?style=flat-square)
 ![Language](https://img.shields.io/badge/Go-1.25%2B-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Frontend](https://img.shields.io/badge/React-TS%20strict-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -344,7 +344,7 @@ MIT. See [LICENSE](./LICENSE).
 
 <div align="center">
 
-**v1.0.0**. First stable release.
+**v1.0.1**. Bug fixes and security hardening.
 Engine, Collections, Auth, REST, Realtime, Files, SDKs, CLI, Admin GUI.
 
 [Changelog](./CHANGELOG.md) | [Roadmap](./docs/roadmap.md) | [Issues](https://github.com/N9601/SolderDB/issues)
